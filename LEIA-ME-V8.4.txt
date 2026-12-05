@@ -1,0 +1,4 @@
+V8.4 — Compras de Casa
+Correção visual: quadrado salmão suave (#F4AD98) com visto preto.
+Carregar os ficheiros no mesmo repositório. Não apagar dados nem desinstalar.
+Servidor, catálogo e configuração mantidos da V8.3.
