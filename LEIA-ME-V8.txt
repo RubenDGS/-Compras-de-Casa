@@ -1,0 +1,3 @@
+Compras de Casa V8
+Extrair ZIP e carregar os ficheiros index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png na raiz do repositório GitHub existente. worker.js e wrangler.toml são cópias inalteradas da versão anterior, incluídas para referência; não é necessário substituir se já funcionam.
+Após GitHub Pages publicar, abrir a aplicação no Chrome e escolher Instalar aplicação ou menu > Adicionar ao ecrã inicial. Partilhar o link da lista com a outra pessoa; ambas devem usar o mesmo link de lista. A sincronização necessita de internet. O catálogo é genérico, não oficial, sem fotografias de produtos nem confirmação de stock. O logótipo é o aprovado.
