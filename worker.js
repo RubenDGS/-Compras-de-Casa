@@ -5,7 +5,7 @@ export default {async fetch(request,env){
  if(request.method==='OPTIONS')return new Response(null,{status:204,headers});
  const u=new URL(request.url),list=u.searchParams.get('list');
  try{
- if(!list){await env.DB.prepare('SELECT 1').first();return json({estado:'OK',aplicacao:'Compras de Casa',base_de_dados:'Ligada',versao:2});}
+ if(!list){await env.DB.prepare('SELECT 1').first();return json({estado:'OK',aplicacao:'Compras de Casa',base_de_dados:'Ligada',versao:82});}
  if(!/^[a-zA-Z0-9_-]{1,100}$/.test(list))return json({erro:'Lista inválida'},400);
  await env.DB.prepare('CREATE TABLE IF NOT EXISTS compras_items_v2 (id TEXT PRIMARY KEY, list_id TEXT NOT NULL, name TEXT NOT NULL, quantity TEXT NOT NULL, bought INTEGER NOT NULL DEFAULT 0, created INTEGER NOT NULL)').run();
  await env.DB.prepare('CREATE INDEX IF NOT EXISTS compras_items_v2_list ON compras_items_v2(list_id,created)').run();
