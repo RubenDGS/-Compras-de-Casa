@@ -1,0 +1,7 @@
+name = "compras-de-casa"
+main = "worker.js"
+compatibility_date = "2026-12-05"
+[[d1_databases]]
+binding = "DB"
+database_name = "compras-de-casa-db"
+database_id = "SUBSTITUIR_PELO_ID_COMPLETO_D1"

@@ -1,0 +1,4 @@
+V2 - Compras de Casa
+O index.html é compatível com worker.js. O Worker usa uma nova tabela compras_items_v2 sem apagar tabelas existentes. Não é feita migração de dados anteriores. O link de lista funciona como chave de acesso: quem o possuir pode editar.
+Antes de publicar via GitHub/Cloudflare, substituir SUBSTITUIR_PELO_ID_COMPLETO_D1 no wrangler.toml pelo identificador completo da base existente. Não criar outra base. Configurar a ligação Git do Worker existente e comando npx wrangler deploy. Não publicar o wrangler.toml incompleto. O index.html anterior já é compatível; não é necessário substituir se estiver publicado.
+Teste após publicação: abrir https://compras-de-casa.rdgsantos1987-rs.workers.dev/?list=teste e verificar items: []. Depois testar uma lista real em dois dispositivos.
