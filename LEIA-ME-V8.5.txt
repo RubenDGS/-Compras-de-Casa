@@ -1,0 +1,4 @@
+V8.5 — Compras de Casa
+Quantidades sem zeros decimais desnecessários na lista e catálogo. Frações reais preservadas.
+Carregar os ficheiros no mesmo repositório. Não apagar dados nem desinstalar.
+Servidor e configuração inalterados.
