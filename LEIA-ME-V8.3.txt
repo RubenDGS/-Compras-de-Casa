@@ -1,0 +1,1 @@
+V8.3: carregar todos os ficheiros no GitHub. Aguardar também o deploy Cloudflare. Gerir catálogo permite editar e eliminar produtos originais e personalizados. Alterações não modificam artigos já na lista de compras. Não apagar dados nem base D1. A barra de navegação Android pode manter a cor da instalação anterior; não é controlável diretamente pela página.
