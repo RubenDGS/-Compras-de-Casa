@@ -1,0 +1,4 @@
+V8.6 — Compras de Casa
+Removido o formulário de adição manual da lista. Adicionar produtos pelo catálogo.
+Carregar os ficheiros no mesmo repositório. Não apagar dados nem desinstalar.
+Servidor e configuração inalterados.
